@@ -1,0 +1,5 @@
+flask
+transformers>=4.0.0
+torch  # or 'torch' cpu-only version; if you can't install torch, you'll be limited to remote models
+accelerate  # optional but may help
+gunicorn  # optional for deployment

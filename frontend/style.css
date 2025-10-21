@@ -1,0 +1,21 @@
+/* style.css - simple responsive chat */
+:root{--bg:#f3f4f6;--card:#ffffff;--accent:#334155}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial;background:var(--bg);color:#0f172a}
+.container{max-width:800px;margin:24px auto;background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.08);overflow:hidden}
+header{padding:16px 20px;border-bottom:1px solid #eef2f7}
+header h1{margin:0;font-size:1.25rem;color:var(--accent)}
+main{padding:12px}
+#messages{min-height:300px;max-height:60vh;overflow:auto;padding:8px}
+.msg{margin:10px 0;display:flex}
+.msg.user{justify-content:flex-end}
+.bubble{max-width:80%;padding:12px 14px;border-radius:12px;background:#eef2ff;color:#05204a;white-space:pre-wrap}
+.msg.user .bubble{background:#dbeafe}
+#controls{display:flex;gap:8px;padding:12px 0}
+#input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6eef7;min-height:48px;resize:vertical}
+#send{padding:10px 16px;border-radius:8px;border:none;background:#0f172a;color:#fff;cursor:pointer}
+footer{padding:10px 16px;border-top:1px solid #eef2f7;text-align:center;font-size:0.85rem;color:#64748b}
+@media (max-width:600px){
+  .container{margin:8px;border-radius:0}
+  .bubble{max-width:95%}
+}
